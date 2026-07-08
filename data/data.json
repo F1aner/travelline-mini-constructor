@@ -1,0 +1,312 @@
+{
+    "hero": {
+        "title": "TRAVELLINE",
+        "subtitle": "Стабильно растём и принимаем новые вызовы TravelTech индустрии",
+        "since": "с 2008 года",
+        "stats": [
+            {
+                "id": 1,
+                "value": "300+",
+                "label": "сотрудников в техотделе и более 700 в компании"
+            },
+            {
+                "id": 2,
+                "value": "12 000+",
+                "label": "клиентов работают с нами"
+            },
+            {
+                "id": 3,
+                "value": "топ-50",
+                "label": "в рейтинге работодателей hh.ru 2022–2024 гг."
+            },
+            {
+                "id": 4,
+                "value": ">1,5 млн",
+                "label": "гостей в месяц бронируют через TravelLine"
+            }
+        ]
+    },
+    "team": {
+        "sectionTitle": "Любим и бережём свою команду",
+        "sectionSubtitle": "300+ человек, которые вдохновляют своими достижениями",
+        "members": [
+            {
+                "id": 1,
+                "name": "Юра Костин",
+                "position": "CPO",
+                "photo": "/image/team/placeholder.svg",
+                "telegram": "",
+                "vk": ""
+            },
+            {
+                "id": 2,
+                "name": "Ваня Потехин",
+                "position": "старший руководитель проектов",
+                "photo": "/image/team/placeholder.svg",
+                "telegram": "",
+                "vk": ""
+            },
+            {
+                "id": 3,
+                "name": "Костя Дмитриев",
+                "position": "специалист по информационным системам",
+                "photo": "/image/team/placeholder.svg",
+                "telegram": "",
+                "vk": ""
+            },
+            {
+                "id": 4,
+                "name": "Лена Мочалова",
+                "position": "руководитель HR-отдела",
+                "photo": "/image/team/placeholder.svg",
+                "telegram": "",
+                "vk": ""
+            },
+            {
+                "id": 5,
+                "name": "Гасан Агаев",
+                "position": "руководитель проекта",
+                "photo": "/image/team/placeholder.svg",
+                "telegram": "",
+                "vk": ""
+            },
+            {
+                "id": 6,
+                "name": "Таня Глазырина",
+                "position": "продуктовый дизайнер",
+                "photo": "/image/team/placeholder.svg",
+                "telegram": "",
+                "vk": ""
+            },
+            {
+                "id": 7,
+                "name": "Саша Очеев",
+                "position": "инженер-программист",
+                "photo": "/image/team/placeholder.svg",
+                "telegram": "",
+                "vk": ""
+            },
+            {
+                "id": 8,
+                "name": "Настя Волкова",
+                "position": "руководитель отдела дизайна",
+                "photo": "/image/team/placeholder.svg",
+                "telegram": "",
+                "vk": ""
+            }
+        ]
+    },
+    "timeline": {
+        "sectionTitle": "Развиваем платформу",
+        "items": [
+            {
+                "id": 1,
+                "year": "2008",
+                "name": "Founding",
+                "badge": "B2B",
+                "description": "Основание компании TravelLine."
+            },
+            {
+                "id": 2,
+                "year": "2009",
+                "name": "Booking Engine",
+                "badge": "B2C",
+                "description": "Модуль бронирования для сайта отеля. Флагманский продукт, который соединяет гостя и гостиницу."
+            },
+            {
+                "id": 3,
+                "year": "2011",
+                "name": "PMS Integration",
+                "badge": "B2B",
+                "description": "Интеграция с АСУ: данные о бронированиях, ценах и доступности синхронизируются с системой управления гостиницей."
+            },
+            {
+                "id": 4,
+                "year": "2013",
+                "name": "Channel Manager",
+                "badge": "B2B",
+                "description": "Менеджер каналов бронирования: синхронизация цен и квот между отелем и 130+ партнёрами."
+            },
+            {
+                "id": 5,
+                "year": "2016",
+                "name": "WebPMS",
+                "badge": "B2B",
+                "description": "Система управления для отелей: брони, номера и доход доступны из любой точки мира."
+            },
+            {
+                "id": 6,
+                "year": "2024",
+                "name": "Partner API",
+                "badge": "B2B",
+                "description": "Набор публичных API-компонентов платформы для интеграций внешних систем."
+            }
+        ]
+    },
+    "directions": {
+        "sectionTitle": "Направления",
+        "items": [
+            {
+                "id": 1,
+                "title": "Backend",
+                "technologies": [
+                    "C#",
+                    ".NET",
+                    "PostgreSQL",
+                    "Redis",
+                    "RabbitMQ",
+                    "ClickHouse",
+                    "Go"
+                ],
+                "description": "Разрабатываем мозг клиентских и платформенных сервисов компании: серверная часть, базы данных, быстрые и безопасные API, высокие нагрузки."
+            },
+            {
+                "id": 2,
+                "title": "Frontend",
+                "technologies": [
+                    "React 19",
+                    "TypeScript",
+                    "Vite",
+                    "SASS",
+                    "Jest"
+                ],
+                "description": "Основной проект — форма бронирования B2C, которой пользуются около миллиона человек в месяц. Развиваем и переписываем на современный стек."
+            },
+            {
+                "id": 3,
+                "title": "Тестирование",
+                "technologies": [
+                    "Java",
+                    "Selenium",
+                    "TestNG",
+                    "Postman",
+                    "Jenkins"
+                ],
+                "description": "Внимательные и дотошные специалисты. Участвуют на всех этапах создания продукта — от анализа требований до деплоя в продакшен."
+            },
+            {
+                "id": 4,
+                "title": "Аналитика",
+                "technologies": [
+                    "Python",
+                    "MS SQL",
+                    "ClickHouse",
+                    "Power BI"
+                ],
+                "description": "Упорядочивают хаос и помогают командам принимать решения на основе данных. Строят отчёты и разрабатывают собственные аналитические инструменты."
+            }
+        ]
+    },
+    "vacancies": {
+        "sectionTitle": "Ищем прямо сейчас",
+        "items": [
+            {
+                "id": 1,
+                "title": "Senior Site Reliability Engineer (SRE)",
+                "format": "удалённо",
+                "url": "https://hh.ru/"
+            },
+            {
+                "id": 2,
+                "title": "Аналитик данных (финансовое направление)",
+                "format": "удалённо",
+                "url": "https://hh.ru/"
+            },
+            {
+                "id": 3,
+                "title": "Python Developer, AI team",
+                "format": "Йошкар-Ола",
+                "url": "https://hh.ru/"
+            }
+        ]
+    },
+    "perks": {
+        "sectionTitle": "Плюшки и всё такое",
+        "items": [
+            {
+                "id": 1,
+                "title": "Онбординг в компанию",
+                "description": "Наставник поможет быстро включиться в работу."
+            },
+            {
+                "id": 2,
+                "title": "Поездки и обучение",
+                "description": "Курсы, конференции и мастер-классы за счёт компании. Корпоративная библиотека и тренинги."
+            },
+            {
+                "id": 3,
+                "title": "Рост и грейды",
+                "description": "Вместе отмечаем победы и обсуждаем точки роста один на один. Пересматриваем зарплату и задачи."
+            },
+            {
+                "id": 4,
+                "title": "Здоровье и спорт",
+                "description": "Абонементы на спорт с первого месяца, ДМС со стоматологией, тренажёрный зал в офисе."
+            },
+            {
+                "id": 5,
+                "title": "Обед",
+                "description": "Кормим в офисе за счёт компании, а удалёнщикам компенсируем затраты на обеды."
+            },
+            {
+                "id": 6,
+                "title": "Бонусы",
+                "description": "Премии и мерч, финансовая поддержка на важные события, ежегодный бонус на технику."
+            }
+        ]
+    },
+    "offices": {
+        "sectionTitle": "Работай как удобно",
+        "subtitle": "Наши офисы в Йошкар-Оле, Казани и Санкт-Петербурге, а удалённые сотрудники — более чем в 30 городах",
+        "items": [
+            {
+                "id": 1,
+                "city": "Йошкар-Ола",
+                "description": "Главный офис компании на берегу Малой Кокшаги.",
+                "photo": "/image/office/placeholder.svg"
+            },
+            {
+                "id": 2,
+                "city": "Казань",
+                "description": "Офис в центре города, рядом с метро.",
+                "photo": "/image/office/placeholder.svg"
+            },
+            {
+                "id": 3,
+                "city": "Санкт-Петербург",
+                "description": "Офис для команд, которым удобнее работать из Питера.",
+                "photo": "/image/office/placeholder.svg"
+            }
+        ]
+    },
+    "clients": {
+        "sectionTitle": "Нам доверяют",
+        "logos": [
+            {
+                "id": 1,
+                "name": "Яндекс",
+                "logo": "/image/clients/placeholder.svg"
+            },
+            {
+                "id": 2,
+                "name": "Островок",
+                "logo": "/image/clients/placeholder.svg"
+            },
+            {
+                "id": 3,
+                "name": "Суточно.ru",
+                "logo": "/image/clients/placeholder.svg"
+            },
+            {
+                "id": 4,
+                "name": "Забронируй",
+                "logo": "/image/clients/placeholder.svg"
+            }
+        ]
+    },
+    "contact": {
+        "title": "Напиши нам",
+        "subtitle": "Если заполнишь форму, наш прекрасный эйчар с тобой свяжется",
+        "buttonText": "Отправить"
+    }
+}
